@@ -18,6 +18,10 @@ This is useful when publishing CWL-based application packages through OGC API - 
 > `cwl2ogc` command was removed in 0.18.0. The Python library remains available.
 > See the [plugin guide](docs/plugin.md) for installation and usage.
 
+> [!IMPORTANT]
+> Starting with version 0.23.0, Python 3.10 support has been removed because it has
+> reached end of life (EOL). Python 3.15 is now supported.
+
 ## Why
 
 The OGC API - Processes Deploy/Replace/Undeploy workflow requires a process description that exposes valid input and output metadata. `cwl2ogc` helps generate that description directly from CWL definitions.

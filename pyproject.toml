@@ -8,7 +8,7 @@ dynamic = ["version"]
 description = 'CWL Worflow inputs/outputs to OGC API Processes inputs/outputs'
 
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 keywords = [
@@ -24,17 +24,17 @@ authors = [
 classifiers = [
   "Development Status :: 4 - Beta",
   "Programming Language :: Python",
-  "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
   "Programming Language :: Python :: Implementation :: CPython",
   "Programming Language :: Python :: Implementation :: PyPy",
 ]
 dependencies = [
   "loguru==0.7.3",
-  "transpiler-mate-api>=1.0.0"
+  "transpiler-mate-api>=1.1.0"
 ]
 
 # ---------------------------------------------------------------------------
@@ -123,7 +123,7 @@ test-cov = "pytest --cov=cwl2ogc --cov-report=term-missing --cov-report=xml:cove
 test-show-setup = "pytest --setup-show {args:tests}"
 
 [[tool.hatch.envs.test.matrix]]
-python = ["3.10", "3.11", "3.12", "3.13", "3.14"]
+python = ["3.11", "3.12", "3.13", "3.14", "3.15"]
 
 # ---------------------------------------------------------------------------
 # Pytest
