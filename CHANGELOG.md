@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.23.0] - 2026-12-03
+
+### Changed
+
+- Bump the package minor version from 0.22.2 to 0.23.0.
+- Require Python 3.11 or newer, remove the Python 3.10 classifier, and add the Python 3.15 classifier.
+- Set the Hatch test matrix and package workflow Python matrix to Python 3.11–3.15.
+- Remove the local editable `transpiler-mate-api` override from `[tool.uv.sources]`.
+- Document Python version support in the README and documentation landing page with notices for version 0.23.0.
+
 ## [0.22.2] - 2026-10-01
 
 ### Fixed
@@ -132,7 +142,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed the STAC Item public schema URL.
 - Fixed a Python `cgi` import issue, pdoc installation, import organization, f-string syntax, documentation links, and CI/package workflow issues.
 
-[Unreleased]: https://github.com/transpiler-mate/cwl2ogc/compare/v0.22.2...HEAD
+[Unreleased]: https://github.com/transpiler-mate/cwl2ogc/compare/v0.23.0...HEAD
+[0.23.0]: https://github.com/transpiler-mate/cwl2ogc/compare/v0.22.2...v0.23.0
 [0.22.2]: https://github.com/transpiler-mate/cwl2ogc/compare/v0.22.1...v0.22.2
 [0.22.1]: https://github.com/transpiler-mate/cwl2ogc/compare/v0.22.0...v0.22.1
 [0.22.0]: https://github.com/transpiler-mate/cwl2ogc/compare/v0.21.0...v0.22.0
