@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling>=1.32.4"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -113,7 +113,7 @@ skip-install = false
 dependencies = [
   "click>=8.4.2,<9",
   "pytest>=9.0.3,<10",
-  "pytest-cov>=6.2,<8",
+  "pytest-cov>=7.1.0,<8",
 ]
 
 [tool.hatch.envs.test.scripts]
@@ -146,9 +146,9 @@ xfail_strict = true
 [tool.hatch.envs.dev]
 skip-install = false
 dependencies = [
-  "mypy>=2.3.0",
+  "mypy>=2.4.1",
   "types-jsonschema>=4.26.0.20260518",
-  "ruff>=0.16.0",
+  "ruff>=0.17.6",
   "bandit>=1.9.4",
   "click>=8.4.2,<9",
   "pytest>=9.0.3,<10",
@@ -304,5 +304,5 @@ check = [
 test = [
   "click>=8.4.2,<9",
   "pytest>=9.0.3,<10",
-  "pytest-cov>=6.2,<8"
+  "pytest-cov>=7.1.0,<8"
 ]
